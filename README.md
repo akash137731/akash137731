@@ -2,9 +2,17 @@
 
 # Namaste! 🙏 I'm Akash
 
-### I make free, desi browser games you can play with friends — no download, no login 🎮
+### 🎬 Video editor by profession · 🎮 I build free desi games & tools
 
 </div>
+
+## 🎬 EditKaro — free AI video editor (new!)
+
+<a href="https://github.com/akash137731/EditKaro"><img src="https://raw.githubusercontent.com/akash137731/EditKaro/main/docs/editkaro_demo.gif" width="600"></a>
+
+Type in Hinglish — *"gaane ki beat pe reel banao, cinematic look"* — and it edits for you: beat-synced cuts, color grading, transitions, text, and AI that watches your clips and reviews its own edit. Free (ffmpeg + Gemini free API), runs on your PC.
+
+👉 **[akash137731/EditKaro](https://github.com/akash137731/EditKaro)** — ⭐ star karo agar pasand aaye!
 
 ## 🕹️ My games
 
@@ -22,6 +30,8 @@
 ![three.js](https://img.shields.io/badge/three.js-000000?logo=threedotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?logo=ffmpeg&logoColor=white)
 ![Claude](https://img.shields.io/badge/Built_with-Claude_AI-D97757)
 
 ## 🤝 Say hi
